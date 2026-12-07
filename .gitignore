@@ -1,0 +1,31 @@
+# dependencies and build output
+node_modules
+dist
+*.tsbuildinfo
+
+# environment and deployment (Vercel CLI writes .vercel/)
+.env
+.env.*
+!.env.example
+*.local
+.vercel
+
+# logs
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
+
+# tooling
+/.claude
+
+# original photos used by `npm run images` (not stored in the repo; high-resolution originals can carry EXIF/GPS)
+/pic1.jpeg
+/pic.png

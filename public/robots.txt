@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shree-raksha-portfolio.vercel.app/sitemap.xml
